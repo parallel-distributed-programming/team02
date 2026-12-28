@@ -6,3 +6,5 @@ code/*
 !code/*.cc
 !code/*.h
 !code/problem.md
+!code/*.sh
+!code/*.py
